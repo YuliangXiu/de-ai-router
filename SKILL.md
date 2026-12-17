@@ -103,3 +103,4 @@ description: 去AI味指令路由器。当用户说"去AI味""说人话""humaniz
 - lieflat 的流程是强制的"先报告后改写"：它默认不在第一轮动稿。用户只想直接拿到改后全文时，走 qu-ai-wei 白名单模式，或明确让 lieflat 跳过报告环节。
 - lieflat 的 X 级清单（配对复测已否决的伪信号，如"概括替代具体"、黑名单词"赋能/闭环/抓手"、"首先/其次"连接词）是跨 skill 的通用禁令：无论走哪个 skill，都不要拿这些当改写理由。
 - dsh-prose-standard / dsh-trim-cot-leakage 要求显式 scope（文件或目录路径），不给会先要 scope 而不是自己开工；它们按 DeepSeek Harness 仓库写成，SKILL.md 里的仓库内链（docs/AGENTS.md、vendor/、.agents/notes/archived/）指向上游 deepseek-harness，本地没有这些文件，照原则执行即可。它们面向英文技术散文——中文散文别用，走 qu-ai-wei / lieflat。
+- 当输入是其他模型（Claude/GPT/Gemini/DeepSeek/Qwen 等）返回的反馈、评审、建议或总结时，默认也按本表路由再过一遍（技术散文首选 dsh-prose-standard，推理过程泄漏叠加 dsh-trim-cot-leakage，中文散文走 qu-ai-wei），不必等用户说"去AI味"。
