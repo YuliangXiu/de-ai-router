@@ -1,6 +1,6 @@
 # NOTICE — 收录 skills 的来源与许可
 
-本仓库 `skills/` 目录打包了 11 个第三方去 AI 味 skills，方便一键安装。所有内容版权归原作者；本仓库仅做聚合分发，聚合本身（`de-ai-router/SKILL.md` 路由逻辑）为 MIT。
+本仓库 `skills/` 目录打包了 13 个第三方去 AI 味 skills，方便一键安装。所有内容版权归原作者；本仓库仅做聚合分发，聚合本身（`de-ai-router/SKILL.md` 路由逻辑）为 MIT。
 
 | Skill | 上游来源 | 许可 | 收录说明 |
 |-------|---------|------|---------|
@@ -15,6 +15,8 @@
 | **no-ai-slop** | https://github.com/petergyang/no-ai-slop | MIT（上游仓库 LICENSE） | 收录 SKILL.md + eval.md |
 | **anti-slop** | elithrar/dotfiles（agents-skills/anti-slop） | MIT（上游仓库 LICENSE） | 完整收录 |
 | **humanize** | aasha（源仓库未详，本地快照） | MIT（见其 LICENSE） | 完整收录，含 sloplint 工具 |
+| **dsh-prose-standard** | https://github.com/deepseek-ai/deepseek-harness（`.agents/skills/dsh-prose-standard`） | MIT（上游仓库 LICENSE） | 收录 SKILL.md + references/examples.md。DeepSeek 官方 Harness 仓库写作规范；SKILL.md 内指向 `docs/AGENTS.md`、`vendor/`、`dsh-doc-writing` 等仓库内链保留上游原样（未随包收录） |
+| **dsh-trim-cot-leakage** | https://github.com/deepseek-ai/deepseek-harness（`.agents/skills/dsh-trim-cot-leakage`） | MIT（上游仓库 LICENSE） | 收录 SKILL.md + references/examples.md + references/recall-batteries.md。dsh-prose-standard 的配套 skill（推理过程泄漏清理） |
 
 ## 免责
 
